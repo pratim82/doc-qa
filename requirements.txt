@@ -1,0 +1,7 @@
+streamlit
+openai
+langchain
+langchain-openai
+langgraph
+pymupdf
+python-dotenv
